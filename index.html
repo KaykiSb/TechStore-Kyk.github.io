@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TechStore: tecnologia e acessórios para o seu dia a dia.">
+  <title>TechStore | Tecnologia para você</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#"><span class="brand-mark">T</span> Tech<span>Store</span></a>
+      <nav><a href="#produtos">Produtos</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
+      <button class="cart-button" id="go-cart">Carrinho <span id="cart-count">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">TECNOLOGIA • INOVAÇÃO • QUALIDADE</span>
+          <h1>Seu próximo upgrade começa <em>aqui.</em></h1>
+          <p>Descubra acessórios e dispositivos para trabalhar, jogar, criar e aproveitar cada momento.</p>
+          <a class="primary-button" href="#produtos">Explorar produtos <span>→</span></a>
+          <div class="trust-row"><span>✓ Compra simples</span><span>✓ Pix seguro</span><span>✓ Suporte ao cliente</span></div>
+        </div>
+        <div class="hero-art">
+          <div class="hero-glow"></div>
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1000&q=85" alt="Mesa de trabalho com computador e tecnologia">
+          <div class="floating-tag"><b>TechStore</b><small>Tecnologia para o seu ritmo</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section" id="produtos">
+      <div class="section-heading">
+        <div><span class="eyebrow">ESCOLHA O SEU PRÓXIMO PRODUTO</span><h2>Produtos em destaque</h2><p>Adicione ao carrinho e gere um Pix no checkout.</p></div>
+        <label class="search"><span>⌕</span><input id="search" type="search" placeholder="Buscar produto..."></label>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="todos">Todos</button>
+        <button class="filter" data-category="audio">Áudio</button>
+        <button class="filter" data-category="wearables">Wearables</button>
+        <button class="filter" data-category="informatica">Informática</button>
+        <button class="filter" data-category="acessorios">Acessórios</button>
+      </div>
+      <div class="product-grid" id="product-grid">
+        <article class="product-card" data-id="fone-bluetooth" data-name="Fone Bluetooth" data-price="189.90" data-category="audio">
+          <a class="product-open" href="produtos/fone-bluetooth.html" aria-label="Ver detalhes de Fone Bluetooth"><div class="product-image"><span class="product-tag">Mais vendido</span><img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=800&q=85" alt="Fone de ouvido sem fio"></div></a>
+          <div class="product-info"><small>ÁUDIO</small><h3><a class="product-title-link" href="produtos/fone-bluetooth.html">Fone Bluetooth</a></h3><p>Som imersivo e liberdade sem fios para o dia a dia.</p><div class="buy-row"><strong>R$ 189,90</strong><button class="add-button">Adicionar +</button></div></div>
+        </article>
+        <article class="product-card" data-id="smartwatch" data-name="Smartwatch" data-price="299.90" data-category="wearables">
+          <a class="product-open" href="produtos/smartwatch.html" aria-label="Ver detalhes de Smartwatch"><div class="product-image"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=85" alt="Relógio de pulso moderno"></div></a>
+          <div class="product-info"><small>WEARABLES</small><h3><a class="product-title-link" href="produtos/smartwatch.html">Smartwatch</a></h3><p>Notificações e acompanhamento da rotina no pulso.</p><div class="buy-row"><strong>R$ 299,90</strong><button class="add-button">Adicionar +</button></div></div>
+        </article>
+        <article class="product-card" data-id="caixa-som" data-name="Caixa de som portátil" data-price="159.90" data-category="audio">
+          <a class="product-open" href="produtos/caixa-som.html" aria-label="Ver detalhes de Caixa de som portátil"><div class="product-image"><img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=800&q=85" alt="Caixa de som portátil"></div></a>
+          <div class="product-info"><small>ÁUDIO</small><h3><a class="product-title-link" href="produtos/caixa-som.html">Caixa de som portátil</a></h3><p>Leve sua música com você e compartilhe bons momentos.</p><div class="buy-row"><strong>R$ 159,90</strong><button class="add-button">Adicionar +</button></div></div>
+        </article>
+        <article class="product-card" data-id="notebook" data-name="Notebook" data-price="2899.90" data-category="informatica">
+          <a class="product-open" href="produtos/notebook.html" aria-label="Ver detalhes de Notebook"><div class="product-image"><img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=85" alt="Notebook aberto sobre uma mesa"></div></a>
+          <div class="product-info"><small>INFORMÁTICA</small><h3><a class="product-title-link" href="produtos/notebook.html">Notebook</a></h3><p>Produtividade e mobilidade para estudar e trabalhar.</p><div class="buy-row"><strong>R$ 2.899,90</strong><button class="add-button">Adicionar +</button></div></div>
+        </article>
+        <article class="product-card" data-id="teclado" data-name="Teclado mecânico" data-price="249.90" data-category="acessorios">
+          <a class="product-open" href="produtos/teclado.html" aria-label="Ver detalhes de Teclado mecânico"><div class="product-image"><img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=800&q=85" alt="Teclado mecânico para computador"></div></a>
+          <div class="product-info"><small>ACESSÓRIOS</small><h3><a class="product-title-link" href="produtos/teclado.html">Teclado mecânico</a></h3><p>Conforto e precisão para digitar ou jogar.</p><div class="buy-row"><strong>R$ 249,90</strong><button class="add-button">Adicionar +</button></div></div>
+        </article>
+        <article class="product-card" data-id="mouse" data-name="Mouse sem fio" data-price="99.90" data-category="acessorios">
+          <a class="product-open" href="produtos/mouse.html" aria-label="Ver detalhes de Mouse sem fio"><div class="product-image"><img src="https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=800&q=85" alt="Mouse de computador"></div></a>
+          <div class="product-info"><small>ACESSÓRIOS</small><h3><a class="product-title-link" href="produtos/mouse.html">Mouse sem fio</a></h3><p>Precisão e praticidade para sua estação de trabalho.</p><div class="buy-row"><strong>R$ 99,90</strong><button class="add-button">Adicionar +</button></div></div>
+        </article>
+      </div>
+      <p class="demo-note">Catálogo e preços demonstrativos. Confirme estoque, valores e condições antes de publicar a loja.</p>
+    </section>
+
+    <section class="about" id="sobre"><div class="container about-inner"><div class="about-mark">TS<span>+</span></div><div><span class="eyebrow">SOBRE A TECHSTORE</span><h2>Tecnologia que acompanha você.</h2><p>Somos uma loja criada para aproximar pessoas de produtos úteis e inovadores. Queremos tornar sua experiência de compra simples, clara e segura.</p></div></div></section>
+
+    <section class="container checkout-section" id="carrinho">
+      <div class="checkout-title"><div><span class="eyebrow">SEU PEDIDO</span><h2>Carrinho e checkout</h2><p>Confira os itens e informe os dados para gerar a cobrança Pix.</p></div><div class="cart-symbol">▣</div></div>
+      <div id="cart-items" class="cart-items"><p class="empty-cart">Seu carrinho está vazio. Escolha um produto para começar.</p></div>
+      <div class="total-row"><span>Total</span><strong id="cart-total">R$ 0,00</strong></div>
+      <form id="checkout-form">
+        <h3>Dados do pagador</h3>
+        <div class="form-grid">
+          <label>Nome completo<input id="customer-name" autocomplete="name" required></label>
+          <label>E-mail<input id="customer-email" type="email" autocomplete="email" required></label>
+          <label>CPF<input id="customer-cpf" inputmode="numeric" maxlength="14" placeholder="000.000.000-00" required></label>
+        </div>
+        
+        <fieldset class="payment-methods">
+          <legend>Forma de pagamento</legend>
+          <label class="payment-option"><input type="radio" name="payment-method" value="pix" checked><span><b>Pix</b><small>Geração de cobrança pelo Mercado Pago quando configurado</small></span><strong>Pix</strong></label>
+          <label class="payment-option"><input type="radio" name="payment-method" value="credit"><span><b>Cartão de crédito</b><small>Simulação de pagamento, sem cobrança</small></span><strong>Demo</strong></label>
+          <label class="payment-option"><input type="radio" name="payment-method" value="debit"><span><b>Cartão de débito</b><small>Simulação de pagamento, sem cobrança</small></span><strong>Demo</strong></label>
+          <label class="payment-option"><input type="radio" name="payment-method" value="boleto"><span><b>Boleto bancário</b><small>Simulação de emissão, sem boleto bancário válido</small></span><strong>Demo</strong></label>
+          <label class="payment-option"><input type="radio" name="payment-method" value="cash"><span><b>Dinheiro na entrega</b><small>Opção demonstrativa</small></span><strong>Demo</strong></label>
+        </fieldset>
+
+        <div class="pix-explainer" id="pix-explainer"><b>Pagamento por Pix</b><span>Pix é a única opção preparada para integração real. As demais formas são apenas demonstrações visuais e não movimentam dinheiro.</span></div>
+        <button class="primary-button checkout-button" type="submit" id="pay-button">Gerar Pix <span>→</span></button>
+        <p class="checkout-message" id="checkout-message" role="status" aria-live="polite"></p>
+      </form>
+      <section class="pix-result" id="pix-result" hidden>
+        <h3>Pix gerado</h3><p id="pix-status">Aguardando pagamento.</p>
+        <img id="pix-qr" alt="QR Code Pix" hidden>
+        <label class="copy-label">Pix copia e cola<textarea id="pix-copy" readonly></textarea></label>
+        <button type="button" class="secondary-button" id="copy-pix">Copiar código Pix</button>
+        <a id="open-ticket" class="ticket-link" target="_blank" rel="noopener" hidden>Ver cobrança no Mercado Pago</a>
+        <p class="small-note">Não feche esta página antes de guardar o código. O status é consultado no Mercado Pago.</p>
+      </section>
+    </section>
+  </main>
+
+  <footer id="contato"><div class="container footer-inner"><div><a class="brand footer-brand" href="#"><span class="brand-mark">T</span> Tech<span>Store</span></a><p>Tecnologia para o seu ritmo.</p></div><div class="footer-contact"><b>Contato</b><span>contato@techstore.com.br</span><span>Atendimento: segunda a sexta, 9h às 18h</span></div></div><div class="container footer-bottom">© 2026 TechStore. Projeto de loja virtual.</div></footer>
+  <script src="app.js"></script>
+</body>
+</html>
